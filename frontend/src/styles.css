@@ -299,12 +299,17 @@ footer {
 }
 
 .login-fondo { 
-    min-height: 100vh; 
-    display: flex; 
-    align-items: center; 
-    justify-content: center; 
-    padding: 20px; 
-    background: linear-gradient(135deg, #003514 0%, #064d00 100%); 
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #064d00;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(135deg, #003514 0%, #064d00 100%);
+    background-size: 30px 30px, 30px 30px, 100% 100%;
 }
 
 .login-caja { 
